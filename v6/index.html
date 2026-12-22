@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dolinger Web — вариант 3 «Одна строка»</title>
+<link rel="stylesheet" href="../shared/fonts/fonts2.css">
+<link rel="stylesheet" href="../shared/ui.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#" data-logo aria-label="Dolinger Web, на главную"></a>
+  <nav class="nav" aria-label="Разделы"><a href="#works">Работы</a><a href="#services">Услуги</a><a href="#steps">Этапы</a><a href="#contacts">Контакты</a></nav>
+</header>
+
+<main id="home">
+  <section class="hero" id="hero">
+    <h1 class="seo">Разработка и&nbsp;продвижение IT-проектов</h1>
+    <p class="say" id="say"></p>
+    <div class="hero-b"><button class="btn" id="sendTop">Отправить эту заявку</button><p id="count" aria-live="polite"></p></div>
+    <div class="desk" id="desk"></div>
+  </section>
+
+  <section class="told" id="told"><p id="story"></p></section>
+
+  <section class="works" id="works">
+    <div class="w-h"><h2>Работы</h2><div class="seg" role="group" aria-label="Какие работы показать"><button data-m="all" aria-pressed="true">Все 71</button><button data-m="near" aria-pressed="false" id="segN">Похожие</button></div></div>
+    <ul class="wins" id="wins"></ul>
+    <button class="more" id="allBtn">Показать остальные</button>
+  </section>
+
+  <section class="serv" id="services">
+    <h2>Что ещё добавить в&nbsp;заявку</h2>
+    <div id="servL"></div>
+  </section>
+
+  <section class="steps" id="steps">
+    <h2>Что будет дальше</h2>
+    <ol id="stepList"></ol>
+  </section>
+
+  <section class="end" id="contacts">
+    <form id="ask" novalidate>
+      <p class="say" id="sayEnd"></p>
+      <p class="say">Меня зовут <label><span class="vh">Имя</span><input name="name" autocomplete="name" placeholder="имя" size="6"></label>, звоните <label><span class="vh">Телефон</span><input name="tel" type="tel" autocomplete="tel" placeholder="+7 900 000-00-00" size="16"></label></p>
+      <p class="ask-err" role="alert"></p>
+      <button class="btn">Отправить заявку</button>
+    </form>
+    <div class="ask-ok" id="askOk" hidden tabindex="-1"><p class="say">Заявка отправлена.</p><p>Это макет: данные никуда не ушли. На&nbsp;готовом сайте здесь будет настоящая отправка.</p></div>
+    <p class="end-c"><a href="tel:+79678663526">+7 967 866-35-26</a><a href="mailto:info@dolinger-web.ru">info@dolinger-web.ru</a><span>Работаем по всей России</span></p>
+  </section>
+</main>
+
+<div class="bar" id="bar" aria-hidden="true"><button id="barT" tabindex="-1"></button><button class="btn" id="barGo" tabindex="-1">Отправить</button></div>
+<div class="pop" id="pop" role="listbox" hidden></div>
+<div class="peek" id="peek" aria-hidden="true"></div>
+<article class="case" id="case" hidden tabindex="-1"></article>
+
+<script src="../shared/data.js"></script>
+<script src="../shared/ui.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

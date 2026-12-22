@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dolinger Web — вариант 1 «Кейс на весь экран»</title>
+<link rel="stylesheet" href="../shared/ui.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#" data-logo aria-label="Dolinger Web, на главную"></a>
+  <nav class="nav"><a href="#works">Все работы</a><a href="#services">Услуги</a><a href="#contacts">Контакты</a></nav>
+  <button class="btn top-btn" data-order="">Обсудить проект</button>
+</header>
+
+<main id="home">
+  <section class="reel" id="reel" aria-label="Главные работы">
+    <div class="stage" id="stage">
+      <div class="screens" id="screens"></div>
+      <div class="shade"></div>
+      <div class="stage-in">
+        <h1>Разработка и продвижение IT-проектов</h1>
+        <ul class="names" id="names"></ul>
+        <div class="cap" id="cap" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="works" id="works">
+    <div class="works-head">
+      <h2>Кто вы?</h2>
+      <p>Выберите, чем занимаетесь. Покажем, что делали для таких же компаний.</p>
+    </div>
+    <div class="who" id="who" role="group" aria-label="Отрасль"></div>
+    <p class="found" id="found" aria-live="polite"></p>
+    <ul class="rows" id="rows"></ul>
+    <button class="more" id="more"></button>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Что делаем</h2>
+    <div class="panels" id="panels"></div>
+  </section>
+
+  <section class="end" id="contacts">
+    <button class="end-d" data-order="" aria-label="Обсудить проект">
+      <svg viewBox="0 0 87 100" aria-hidden="true"><path d="M0 0H40C72 0 87 21 87 50S72 100 40 100H0Z"/></svg>
+      <span>Обсудить<br>проект</span>
+    </button>
+    <div class="end-t">
+      <h2>Расскажите, что&nbsp;нужно сделать</h2>
+      <p class="end-c"><a href="tel:+79678663526">+7 967 866-35-26</a><a href="mailto:info@dolinger-web.ru">info@dolinger-web.ru</a></p>
+      <p class="end-s">Работаем по всей России. <a href="../index.html">К трём вариантам</a></p>
+    </div>
+  </section>
+</main>
+
+<article class="case" id="case" hidden tabindex="-1"></article>
+<div class="peek" id="peek" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true">Смотреть</div>
+
+<script src="../shared/data.js"></script>
+<script src="../shared/ui.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

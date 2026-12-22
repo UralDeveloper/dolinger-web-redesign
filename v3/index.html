@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dolinger Web — вариант 3 «Поле кейсов»</title>
+<link rel="stylesheet" href="../shared/ui.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="asking">
+<header class="top">
+  <a class="logo" href="#" data-logo aria-label="Dolinger Web, на главную"></a>
+  <button class="tb" id="about">Услуги и контакты</button>
+  <button class="tb y" data-order="">Обсудить проект</button>
+</header>
+
+<section class="ask" id="ask" aria-labelledby="ask-h">
+  <h1 id="ask-h">Кто вы?</h1>
+  <p>Соберём для вас похожие работы из&nbsp;71.</p>
+  <div class="opts" id="opts"></div>
+</section>
+
+<main id="field" aria-label="Поле с работами">
+  <div class="world" id="world"></div>
+</main>
+
+<div class="dock" id="dock">
+  <button class="d-who" id="again"><b id="ans"></b><span>Сменить</span></button>
+  <button class="d-z" id="zo" aria-label="Отдалить">−</button>
+  <button class="d-z" id="zi" aria-label="Приблизить">+</button>
+  <button class="d-l" id="mode" aria-pressed="false">Списком</button>
+</div>
+
+<section class="list" id="list" hidden aria-label="Работы списком"></section>
+<aside class="info" id="info" hidden tabindex="-1" aria-label="Услуги и контакты"></aside>
+<article class="case" id="case" hidden tabindex="-1"></article>
+
+<script src="../shared/data.js"></script>
+<script src="../shared/ui.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

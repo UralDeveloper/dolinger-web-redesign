@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dolinger Web — три новых варианта</title>
+<link rel="stylesheet" href="shared/fonts/fonts2.css">
+<link rel="stylesheet" href="shared/ui.css">
+<style>
+body{font:400 17px/1.5 'Onest',Arial,sans-serif;background:#fff;color:#17191c}
+main{padding:clamp(24px,3.4vw,54px);min-height:100svh;display:flex;flex-direction:column}
+h1{font-weight:300;font-size:clamp(34px,4.2vw,64px);letter-spacing:-.045em;line-height:1.08}
+.set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,44px);margin:clamp(34px,7vh,80px) 0 60px}
+.set a{display:flex;flex-direction:column}
+video{width:100%;aspect-ratio:16/10;object-fit:cover;background:#f5f6f7;border:1px solid #e2e5e8;border-radius:14px;box-shadow:0 24px 54px -30px rgb(23 25 28/.35);transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .6s}
+h2{font-weight:300;font-size:clamp(30px,2.9vw,46px);letter-spacing:-.045em;line-height:1.1;margin-top:28px}
+p{color:#5f646b;margin:12px 0 24px;max-width:40ch}
+b{margin-top:auto;align-self:flex-start;font-weight:500;line-height:1.2;padding:15px 24px;border-radius:12px;border:1px solid #cfd3d8;transition:background .2s,border-color .2s,color .2s}
+.best b{background:#FFEF33;border-color:#FFEF33}
+.two h2{font-family:'Geist',Arial,sans-serif}.three h2{font-family:'TikTok Sans',Arial,sans-serif}
+.set a:focus-visible{outline:2px solid #17191c;outline-offset:10px;border-radius:14px}
+@media (hover:hover){.set a:hover video{transform:translateY(-8px);box-shadow:0 40px 70px -34px rgb(23 25 28/.5)}.set a:hover b{background:#17191c;border-color:#17191c;color:#fff}}
+.old{margin-top:auto;align-self:flex-start;color:#5f646b;border-bottom:1px solid #cfd3d8;padding:6px 0}
+@media (max-width:900px){.set{grid-template-columns:minmax(0,1fr);gap:64px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Три новых варианта</h1>
+  <div class="set">
+    <a href="v4/index.html"><video src="shared/media/cover/v4.mp4" muted loop playsinline autoplay aria-hidden="true"></video><h2>Поток</h2><p>71&nbsp;работа летит листами, складывается в&nbsp;колоду и&nbsp;раскладывается в&nbsp;сетку. Жёлтый лист ждёт проект посетителя.</p><b>Открыть вариант 1</b></a>
+    <a class="two best" href="v5/index.html"><video src="shared/media/cover/v5.mp4" muted loop playsinline autoplay aria-hidden="true"></video><h2>Чертёж</h2><p>Жёлтая линия делит страницу: слева готовый сайт, справа его чертёж. Этот вариант мы советуем.</p><b>Открыть вариант 2</b></a>
+    <a class="three" href="v6/index.html"><video src="shared/media/cover/v6.mp4" muted loop playsinline autoplay aria-hidden="true"></video><h2>Одна строка</h2><p>Посетитель меняет слова во&nbsp;фразе, сразу видит похожие работы, и&nbsp;фраза становится заявкой.</p><b>Открыть вариант 3</b></a>
+  </div>
+  <a class="old" href="old.html">Первая подборка</a>
+</main>
+<script>if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause()})</script>
+</body>
+</html>

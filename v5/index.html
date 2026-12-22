@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dolinger Web — вариант 2 «Чертёж»</title>
+<link rel="stylesheet" href="../shared/fonts/fonts2.css">
+<link rel="stylesheet" href="../shared/ui.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#" data-logo aria-label="Dolinger Web, на главную"></a>
+  <div class="mode" id="mode" role="group" aria-label="Как показывать страницу"><button data-m="site" aria-pressed="false">Сайт</button><button data-m="both" aria-pressed="true">Пополам</button><button data-m="draft" aria-pressed="false">Чертёж</button></div>
+  <nav class="nav" aria-label="Разделы"><a href="#works">Работы</a><a href="#services">Услуги</a><a href="#steps">Этапы</a><a href="#contacts">Контакты</a></nav>
+  <button class="top-btn" data-order="">Обсудить проект</button>
+</header>
+<div class="line" id="line" aria-hidden="true"><i>сайт</i><i>чертёж</i></div>
+
+<main id="home">
+  <section class="hero" id="hero">
+    <div class="hero-t">
+      <h1 data-dual data-dims>Разработка и&nbsp;продвижение IT&#8209;проектов</h1>
+      <div class="hero-s"><p>Начинаем с&nbsp;чертежа, заканчиваем работающим сайтом. Ведите линию: слева готово, справа рисунок.</p><button class="btn" data-order="">Обсудить проект</button></div>
+    </div>
+    <a class="hero-f dual" href="#case=spasaigon" aria-label="Saigon, смотреть кейс"><img class="fin" src="../shared/media/lead/54.webp" alt=""><img class="dra" src="../shared/media/lead/54l.webp" alt=""></a>
+  </section>
+
+  <section class="belt" id="belt" aria-label="Главные работы"><div class="belt-pin"><div class="track" id="track"></div></div></section>
+
+  <section class="works" id="works">
+    <h2 data-dual>Все работы</h2>
+    <div class="filter" id="filter" role="group" aria-label="Отрасль"></div>
+    <ul class="grid" id="grid"></ul>
+  </section>
+
+  <section class="serv" id="services">
+    <h2 data-dual>Что делаем</h2>
+    <div class="serv-g" id="servG"></div>
+  </section>
+
+  <section class="steps" id="steps"><div class="steps-pin">
+    <div class="steps-l"><h2>Как идёт работа</h2><ol id="stepList"></ol></div>
+    <div class="stage" id="stage" aria-hidden="true"></div>
+  </div></section>
+
+  <section class="end" id="contacts">
+    <h2 data-dual data-dims>Расскажите, что&nbsp;нужно сделать</h2>
+    <div class="end-r"><button class="btn" data-order="">Обсудить проект</button>
+      <p class="end-c"><a href="tel:+79678663526">+7 967 866-35-26</a><a href="mailto:info@dolinger-web.ru">info@dolinger-web.ru</a></p>
+      <p class="end-s">Работаем по всей России</p></div>
+  </section>
+</main>
+
+<article class="case" id="case" hidden tabindex="-1"></article>
+
+<script src="../shared/data.js"></script>
+<script src="../shared/ui.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

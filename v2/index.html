@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dolinger Web — вариант 2 «Жёлтая линия»</title>
+<link rel="stylesheet" href="../shared/ui.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#" data-logo aria-label="Dolinger Web, на главную"></a>
+  <nav class="nav"><a href="#cases">Работы</a><a href="#steps">Как работаем</a><a href="#services">Услуги</a></nav>
+  <button class="btn top-btn" data-order="">Обсудить проект</button>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-t">
+      <h1>Разработка<br>и&nbsp;продвижение<br>IT&#8209;проектов</h1>
+      <p>71 работа в портфолио. Листайте: линия проведёт через шесть главных.</p>
+    </div>
+    <a class="d-box" id="dbox" href="#cases" aria-label="К работам"></a>
+  </section>
+
+  <section id="cases" aria-label="Главные работы"></section>
+
+  <section class="rest" aria-labelledby="rest-h">
+    <h2 id="rest-h">И ещё 65&nbsp;работ</h2>
+    <div class="strip" id="strip"></div>
+  </section>
+
+  <section class="steps" id="steps">
+    <h2>От первой встречи до&nbsp;запуска</h2>
+    <ol id="stepl"></ol>
+  </section>
+
+  <section class="serv" id="services">
+    <h2>Что делаем</h2>
+    <div class="serv-g" id="servg"></div>
+  </section>
+
+  <section class="end" id="contacts">
+    <button class="end-b" id="endb" data-order="">Обсудить проект</button>
+    <div class="end-c"><a href="tel:+79678663526">+7 967 866-35-26</a><a href="mailto:info@dolinger-web.ru">info@dolinger-web.ru</a><span>Работаем по всей России</span><a class="q" href="../index.html">К трём вариантам</a></div>
+  </section>
+</main>
+
+<article class="case" id="case" hidden tabindex="-1"></article>
+
+<script src="../shared/data.js"></script>
+<script src="../shared/ui.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

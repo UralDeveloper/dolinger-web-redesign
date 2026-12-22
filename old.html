@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dolinger Web — три варианта редизайна</title>
+<link rel="stylesheet" href="shared/ui.css">
+<style>
+body{font:400 18px/1.45 'Golos Text',Arial,sans-serif;background:#fff;color:#141414}
+main{display:flex;min-height:100svh}
+a{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:30px;padding:clamp(24px,2.8vw,46px);transition:flex .8s cubic-bezier(.2,.8,.2,1);position:relative;overflow:hidden}
+a:hover,a:focus-visible{flex:1.35}
+a:focus-visible{outline:5px solid #FFF243;outline-offset:-8px}
+video{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:0 0;background:#333}
+h2{text-wrap:balance;overflow-wrap:break-word}
+p{max-width:34ch;margin-top:18px}
+b{align-self:flex-start;background:#FFF243;color:#141414;font-weight:600;padding:15px 24px}
+.a{background:#0c0c0c;color:#fefefe;font-family:'Sofia Sans',Arial,sans-serif;font-size:20px}.a h2{font:800 clamp(56px,6.4vw,104px)/.86 'Sofia Sans Extra Condensed',Impact,sans-serif}
+.b h2{font:300 clamp(34px,3.7vw,60px)/1.1 'Unbounded',Arial,sans-serif;letter-spacing:-.045em}.b b{background:#FFE100;border-radius:99px}.b video{border-radius:18px;background:#fff;border:1px solid #d5d5d0}
+.b::before{content:'';position:absolute;left:0;right:0;top:0;height:14px;background:#FFE100}
+.c{background:#e4e4e1;font-family:'Geologica',Arial,sans-serif}.c h2{font:900 clamp(42px,4.7vw,78px)/.92 'Geologica',Arial,sans-serif;letter-spacing:-.06em}
+.c b{background:#111;color:#fff}
+@media (max-width:900px){main{flex-direction:column}a{gap:22px}}
+</style>
+</head>
+<body>
+<main>
+  <a class="a" href="v1/index.html"><div><h2>Кейс на&nbsp;весь экран</h2><p>Работа заполняет первый экран, а&nbsp;список названий её переключает. Этот вариант мы советуем.</p></div><video src="shared/media/cover/v1.mp4" muted loop playsinline autoplay aria-hidden="true"></video><b>Открыть вариант 1</b></a>
+  <a class="b" href="v2/index.html"><div><h2>Жёлтая линия</h2><p>Линия выходит из&nbsp;буквы D, обводит шесть главных работ и&nbsp;становится кнопкой заявки.</p></div><video src="shared/media/cover/v2.mp4" muted loop playsinline autoplay aria-hidden="true"></video><b>Открыть вариант 2</b></a>
+  <a class="c" href="v3/index.html"><div><h2>Поле кейсов</h2><p>Посетитель отвечает, кто он, и&nbsp;поле собирает вокруг него похожие работы.</p></div><video src="shared/media/cover/v3.mp4" muted loop playsinline autoplay aria-hidden="true"></video><b>Открыть вариант 3</b></a>
+</main>
+<script>if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause()})</script>
+</body>
+</html>
